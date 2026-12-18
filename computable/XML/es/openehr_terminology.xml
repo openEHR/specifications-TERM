@@ -81,8 +81,8 @@
         <concept id="505" rubric="Iluminancia"/>
         <concept id="379" rubric="Inductancia"/>
         <concept id="122" rubric="Longitud"/>
+        <concept id="123" rubric="Nivel (logarítmico)"/>
         <concept id="499" rubric="Intensidad de luz"/>
-        <concept id="123" rubric="Volumen sonoro"/>
         <concept id="504" rubric="Flujo luminoso"/>
         <concept id="378" rubric="Flujo magnético"/>
         <concept id="503" rubric="Densidad de flujo magnético"/>

@@ -7,6 +7,9 @@ openEHR reference model terminology, and artefacts for binding or using standard
 
 == 3.1.0 (unreleased)
 
+- Renamed the property "Loudness" (code 123) to "Level (logarithmic)", with es, ja, pt and zh translations; corrected its decibel units in PropertyUnitData.xml (plain `B` and `dB` added, hearing level, sensation level and SNR labelled on `dB` instead of `dB[SPL]`, slope unit `+[arb'U]{CU/dB}+` added).
+See https://openehr.atlassian.net/browse/SPECPR-549
+
 - Added "legacy conversion" (code 673) to the term mapping purpose vocabulary in openehr_terminology.xml, with es, ja, pt and zh translations.
 See https://openehr.atlassian.net/browse/SPECPR-274
 

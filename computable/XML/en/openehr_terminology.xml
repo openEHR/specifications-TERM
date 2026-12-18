@@ -84,8 +84,8 @@
 		<concept id="379" rubric="Inductance"/>
 		<concept id="122" rubric="Length"/>
 		<concept id="764" rubric="Length per area"/>
+		<concept id="123" rubric="Level (logarithmic)"/>
 		<concept id="499" rubric="Light intensity"/>
-		<concept id="123" rubric="Loudness"/>
 		<concept id="504" rubric="Luminous flux"/>
 		<concept id="378" rubric="Magnetic flux"/>
 		<concept id="503" rubric="Magnetic flux density"/>

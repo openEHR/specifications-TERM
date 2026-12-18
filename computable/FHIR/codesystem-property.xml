@@ -743,6 +743,26 @@
     </designation>
   </concept>
   <concept>
+    <code value="123"/>
+    <display value="Level (logarithmic)"/>
+    <designation>
+      <language value="es"/>
+      <value value="Nivel (logarítmico)"/>
+    </designation>
+    <designation>
+      <language value="ja"/>
+      <value value="レベル（対数）"/>
+    </designation>
+    <designation>
+      <language value="pt"/>
+      <value value="Nível (logarítmico)"/>
+    </designation>
+    <designation>
+      <language value="zh"/>
+      <value value="级（对数）"/>
+    </designation>
+  </concept>
+  <concept>
     <code value="499"/>
     <display value="Light intensity"/>
     <designation>
@@ -760,26 +780,6 @@
     <designation>
       <language value="zh"/>
       <value value="光强"/>
-    </designation>
-  </concept>
-  <concept>
-    <code value="123"/>
-    <display value="Loudness"/>
-    <designation>
-      <language value="es"/>
-      <value value="Volumen sonoro"/>
-    </designation>
-    <designation>
-      <language value="ja"/>
-      <value value="音圧"/>
-    </designation>
-    <designation>
-      <language value="pt"/>
-      <value value="Intensidade sonora"/>
-    </designation>
-    <designation>
-      <language value="zh"/>
-      <value value="响度"/>
     </designation>
   </concept>
   <concept>

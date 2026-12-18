@@ -121,8 +121,8 @@ h| *Code*      h| *Description*       h| *Status*
 | *379*      a| Inductance       | active
 | *122*      a| Length       | active
 | *764*      a| Length per area       | active
+| *123*      a| Level (logarithmic)       | active
 | *499*      a| Light intensity       | active
-| *123*      a| Loudness       | active
 | *504*      a| Luminous flux       | active
 | *378*      a| Magnetic flux       | active
 | *503*      a| Magnetic flux density       | active

@@ -81,8 +81,8 @@
 		<concept id="505" rubric="照度"/>
 		<concept id="379" rubric="电感"/>
 		<concept id="122" rubric="程度"/>
+		<concept id="123" rubric="级（对数）"/>
 		<concept id="499" rubric="光强"/>
-		<concept id="123" rubric="响度"/>
 		<concept id="504" rubric="光通量"/>
 		<concept id="378" rubric="磁通量"/>
 		<concept id="503" rubric="磁通量密度"/>

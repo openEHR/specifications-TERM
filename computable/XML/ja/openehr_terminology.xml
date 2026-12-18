@@ -84,8 +84,8 @@
 		<concept id="379" rubric="インダクタンス"/>
 		<concept id="122" rubric="長さ"/>
 		<concept id="764" rubric="Length per area (en)"/>
+		<concept id="123" rubric="レベル（対数）"/>
 		<concept id="499" rubric="光強度"/>
-		<concept id="123" rubric="音圧"/>
 		<concept id="504" rubric="光束"/>
 		<concept id="378" rubric="磁束"/>
 		<concept id="503" rubric="磁束密度"/>
